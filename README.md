@@ -2,7 +2,7 @@
 
 Türkçe teknik mülakat provası yapmak isteyenler için yazılı soru ve geri bildirim uygulaması. Bir pozisyon ve seviye seçin, cevabınızı yazın ve dört ölçütün her biri için gerekçeli sonuç alın. Puan 4’ün altındaysa eksik kalan beceriyi yeni bir soruda çalışabilirsiniz. İki puan ayrı saklanır.
 
-**[Proje raporu](PROJE.md)** · [Sistem promptları](prompts/) · [Deney kayıtları](test_sonuclari/) · [Örnek puanlama](test_sonuclari/18_ayri_puan.json)
+**[Proje raporu (PDF)](InterviewAI_Proje_Raporu.pdf)** · [Ayrıntılı rapor ve deney günlüğü](PROJE.md) · [Sistem promptları](prompts/) · [Deney kayıtları](test_sonuclari/) · [Örnek puanlama](test_sonuclari/18_ayri_puan.json)
 
 ![InterviewAI’da altı pozisyon ve üç seviyeden seçim yapılabilen hazırlık ekranı](InterviewAI.png)
 
