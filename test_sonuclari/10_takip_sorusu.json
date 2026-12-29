@@ -1,0 +1,47 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "mulakat": {
+    "pozisyon": "Python Developer",
+    "seviye": "Junior",
+    "soru": "Bir e-ticaret uygulamasında, kullanıcıların sepetindeki ürün fiyatlarını içeren bir liste üzerinde işlem yapıyorsun. Listenin içinde bazen hatalı veri girişi olarak 'ücretsiz' gibi sayıya dönüştürülemeyecek metinler bulunabiliyor. Tüm fiyatları toplayan ve metin içeren hatalı verilerle karşılaştığında programın çökmesini engelleyip sadece hatayı atlayarak işleme devam eden bir fonksiyonu nasıl yazarsın?",
+    "olcutler": [
+      "Fiyat listesini parametre olarak alan bir fonksiyon tanımlar veya bu yapıyı açıklar.",
+      "Yalnızca sayılardan oluşan bir listede tüm fiyatları doğru toplayıp sonucu döndürür.",
+      "Sayıya dönüştürülemeyen bir metinle karşılaşınca programın hata vererek durmasını önler.",
+      "Hatalı öğeyi atladıktan sonra gelen geçerli fiyatları da toplama katar."
+    ]
+  },
+  "senaryo": {
+    "ad": "Tam doğru",
+    "cevap": "def sepet_toplami(fiyatlar):\n    toplam = 0\n    for fiyat in fiyatlar:\n        try:\n            toplam += float(fiyat)\n        except (TypeError, ValueError):\n            continue\n    return toplam",
+    "beklenen": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "sonuc": {
+    "olcutler": [
+      {
+        "puan": 1,
+        "gerekce": "Fiyat listesini parametre olarak alan 'sepet_toplami' fonksiyonu doğru bir şekilde tanımlanmış."
+      },
+      {
+        "puan": 1,
+        "gerekce": "Sadece sayısal değerlerden oluşan bir listede toplama işlemi hatasız gerçekleştiriliyor."
+      },
+      {
+        "puan": 1,
+        "gerekce": "try-except bloğu kullanılarak ValueError veya TypeError durumlarında programın çökmesi engellenmiş."
+      },
+      {
+        "puan": 1,
+        "gerekce": "continue ifadesi ile hatalı veriler atlanmış ve döngü sonraki geçerli verilerle devam ettirilmiş."
+      }
+    ],
+    "toplam_puan": 4,
+    "takip_sorusu": "Çözümün oldukça başarılı. Peki, bu fonksiyonu sadece hatalı verileri atlamakla kalmayıp, bu hatalı verilerin neler olduğunu bir liste halinde kullanıcıya raporlayacak şekilde nasıl güncellerdin?"
+  },
+  "sistem_promptu": "10_degerlendirme_sistemi.txt"
+}

@@ -1,0 +1,17 @@
+Aynı soruya verilmiş üç örnek cevabı ve puanlamalarını incele.
+Yalnızca en sondaki aday cevabını değerlendir.
+
+Örnek 1
+Cevap: List değiştirilemez, tuple değiştirilebilir.
+Puan: 0/4 (0 + 0 + 0 + 0)
+Gerekçe: İki özellik ters söylenmiş. İki kullanım örneği de eksik.
+
+Örnek 2
+Cevap: List değiştirilebilir, tuple değiştirilemez.
+Puan: 2/4 (1 + 1 + 0 + 0)
+Gerekçe: İki özellik doğru. İki kullanım örneği de eksik.
+
+Örnek 3
+Cevap: List değiştirilebilir, tuple değiştirilemez. Yapılacak işlerimi listede, bir noktanın sabit koordinatlarını tuple içinde tutarım.
+Puan: 4/4 (1 + 1 + 1 + 1)
+Gerekçe: İki özellik doğru. Her iki yapı için de uygun kullanım örneği verilmiş.

@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "properties": {
+    "olcutler": {
+      "type": "array",
+      "description": "Sorudaki dört ölçütü verilen sırayla değerlendir.",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "properties": {
+          "puan": {"type": "integer", "minimum": 0, "maximum": 1},
+          "gerekce": {"type": "string"}
+        },
+        "required": ["puan", "gerekce"],
+        "additionalProperties": false
+      }
+    },
+    "toplam_puan": {"type": "integer", "minimum": 0, "maximum": 4},
+    "takip_sorusu": {"type": "string"}
+  },
+  "required": ["olcutler", "toplam_puan", "takip_sorusu"],
+  "additionalProperties": false
+}

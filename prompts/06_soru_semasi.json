@@ -1,0 +1,14 @@
+{
+  "type": "object",
+  "properties": {
+    "soru": {"type": "string"},
+    "olcutler": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {"type": "string"}
+    }
+  },
+  "required": ["soru", "olcutler"],
+  "additionalProperties": false
+}

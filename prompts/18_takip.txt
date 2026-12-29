@@ -1,0 +1,8 @@
+İlk soru 4/4 ise takip alanını hiç döndürme.
+Puan 0, 1, 2 veya 3 ise takip alanını mutlaka üret.
+İlk karşılanmayan beceriyi hedefleyen, aynı seviyede tek bir kısa uygulama sorusu hazırla.
+Kişisel veri, sır veya gerçek sistem bilgisi isteme. Siber güvenlikte yalnızca savunma konularını ele al.
+Soruyu tek başına anlaşılır yaz. Gerekli verileri yeniden ver. Adayın önceki cevabına, koduna veya ilk soruya atıf yapma.
+Bu tek senaryoda beklediğin dört küçük adımı 1) 2) 3) 4) biçiminde açıkça belirt. Çözümü verme.
+takip.olcutler içinde yalnızca bu yeni sorunun dört adımına karşılık gelen dört ayrı, somut ve birer puanlık ölçüt yaz.
+İlk sorunun ölçüt listesini kopyalama. Takip cevabı henüz verilmediği için onu puanlama.

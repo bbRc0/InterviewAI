@@ -1,0 +1,17 @@
+# Kişisel yapılandırma ve API anahtarları
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+
+# Yerel ortam ve çalışma notları
+.venv/
+__pycache__/
+*.py[cod]
+FINAL_NOTLARI.md
+DERS_*.md
+tmp/
+output/
+*.local.*
+*.key
+*.pem

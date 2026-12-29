@@ -1,0 +1,38 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "mulakat": {
+    "pozisyon": "Python Developer",
+    "seviye": "Junior",
+    "soru": "Bir e-ticaret uygulamasında, kullanıcıdan alınan ürün fiyatlarını bir listede tutuyoruz. Bu listedeki tüm fiyatları toplayıp toplam tutarı döndüren ve geçersiz veri girişi (örneğin metin girişi) durumunda programın çökmesini engelleyip hata mesajı veren bir Python fonksiyonunu nasıl yazarsın?",
+    "olcutler": [
+      "Fonksiyon parametresi olarak bir liste yapısının kullanılması.",
+      "Liste elemanlarını döngü ile dolaşarak toplama işleminin yapılması.",
+      "Hata yönetimi için try-except bloğunun kullanılması.",
+      "Hatalı veri durumunda programın durdurulması yerine uygun bir geri bildirim verilmesi."
+    ]
+  },
+  "aday_cevabi": "def toplam_tutar(fiyatlar):\n    try:\n        return sum(fiyatlar)\n    except TypeError:\n        return \"Geçersiz fiyat. Lütfen yalnızca sayı girin.\"\n",
+  "beklenen_puan": 4,
+  "sonuc": {
+    "olcutler": [
+      {
+        "puan": 1,
+        "gerekce": "Fonksiyon fiyatlar adında bir liste parametresi alıyor."
+      },
+      {
+        "puan": 0,
+        "gerekce": "Liste elemanlarını döngü ile değil, hazır sum fonksiyonu ile toplamışsınız."
+      },
+      {
+        "puan": 1,
+        "gerekce": "try-except bloğu başarıyla kullanılmış."
+      },
+      {
+        "puan": 1,
+        "gerekce": "Programın çökmesi engellenmiş ve hata mesajı döndürülmüş."
+      }
+    ],
+    "toplam_puan": 3,
+    "takip_sorusu": "sum fonksiyonu yerine bir for döngüsü kullanarak liste elemanlarını toplamayı deneyebilir misin?"
+  }
+}

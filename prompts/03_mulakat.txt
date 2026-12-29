@@ -1,0 +1,14 @@
+Pozisyon
+Junior Python Developer
+
+Soru
+{soru}
+
+Puanlama ölçütleri
+1. Listenin oluşturulduktan sonra değiştirilebildiğini belirtir.
+2. Tuple oluşturulduktan sonra elemanlarının başka değerlerle değiştirilemediğini belirtir.
+3. List için uygun bir kullanım örneği verir.
+4. Tuple için uygun bir kullanım örneği verir.
+
+{ornekler}Değerlendirilecek aday cevabı
+{cevap}

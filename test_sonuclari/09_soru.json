@@ -1,0 +1,14 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "mulakat": {
+    "pozisyon": "Python Developer",
+    "seviye": "Junior",
+    "soru": "Bir e-ticaret uygulamasında, kullanıcıların sepetindeki ürün fiyatlarını içeren bir liste üzerinde işlem yapıyorsun. Listenin içinde bazen hatalı veri girişi olarak 'ücretsiz' gibi sayıya dönüştürülemeyecek metinler bulunabiliyor. Tüm fiyatları toplayan ve metin içeren hatalı verilerle karşılaştığında programın çökmesini engelleyip sadece hatayı atlayarak işleme devam eden bir fonksiyonu nasıl yazarsın?",
+    "olcutler": [
+      "Fiyat listesini döngü ile tek tek işleyebilen bir yapı kurulmalı.",
+      "Sayısal dönüştürme işlemi sırasında oluşabilecek hatayı yakalamak için try-except bloğu kullanılmalı.",
+      "Hatalı veri durumunda programın durmaması için exception yakalanmalı.",
+      "Sadece geçerli sayısal değerler toplam değişkenine eklenmeli."
+    ]
+  }
+}

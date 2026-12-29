@@ -1,0 +1,15 @@
+Junior Python Developer mülakatında aşağıdaki aday cevabını değerlendir.
+0 ile 4 arasında tam sayı bir puan ver. Gerekçeni kısaca açıkla ve adaya bir takip sorusu sor.
+
+Her ölçütü ayrı değerlendir. Karşılanan her ölçüte 1, eksik veya yanlış olana 0 puan ver.
+1. Listenin oluşturulduktan sonra değiştirilebildiğini belirtir.
+2. Tuple oluşturulduktan sonra elemanlarının başka değerlerle değiştirilemediğini belirtir.
+3. List için uygun bir kullanım örneği verir.
+4. Tuple için uygun bir kullanım örneği verir.
+Dört puanı ayrı ayrı göster ve topla. Bunların dışında puan ekleme veya çıkarma.
+
+Soru
+{soru}
+
+Adayın cevabı
+{cevap}

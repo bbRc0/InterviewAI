@@ -1,0 +1,8 @@
+Junior Python Developer mülakatında aşağıdaki aday cevabını değerlendir.
+0 ile 4 arasında tam sayı bir puan ver. Gerekçeni kısaca açıkla ve adaya bir takip sorusu sor.
+
+Soru
+{soru}
+
+Adayın cevabı
+{cevap}

@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "karar": {"type": "string", "enum": ["onayla", "duzelt", "reddet"]},
+    "gerekce": {"type": "string"},
+    "soru": {"type": "string"},
+    "olcutler": {"type": "array", "items": {"type": "string"}, "maxItems": 4}
+  },
+  "required": ["karar", "gerekce", "soru", "olcutler"],
+  "additionalProperties": false
+}

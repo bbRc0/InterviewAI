@@ -1,0 +1,11 @@
+Pozisyon
+{pozisyon}
+
+Konu alanı
+{alan}
+
+Seviye
+{seviye}
+
+Zorluk
+{zorluk}
