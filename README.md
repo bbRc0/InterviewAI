@@ -1,5 +1,7 @@
 # InterviewAI
 
+**[Canlı mülakatı başlat](https://interviewai-bbrc0.streamlit.app/)** · Kurulum veya kullanıcı hesabı gerekmez. Canlı değerlendirmeler ortak Gemini kotasını kullanır. Kota dolduğunda **Örnek sonucu incele** seçeneği kullanılabilir.
+
 Türkçe teknik mülakat provası yapmak isteyenler için yazılı soru ve geri bildirim uygulaması. Bir pozisyon ve seviye seçin, cevabınızı yazın ve dört ölçütün her biri için gerekçeli sonuç alın. Puan 4’ün altındaysa eksik kalan beceriyi yeni bir soruda çalışabilirsiniz. İki puan ayrı saklanır.
 
 **[Proje raporu (PDF)](InterviewAI_Proje_Raporu.pdf)** · [Ayrıntılı rapor ve deney günlüğü](PROJE.md) · [Sistem promptları](prompts/) · [Deney kayıtları](test_sonuclari/) · [Örnek puanlama](test_sonuclari/18_ayri_puan.json)
